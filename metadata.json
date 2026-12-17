@@ -1,0 +1,6 @@
+{
+  "name": "Elder Guard",
+  "description": "AI-Powered Digital Guardian for Senior Safety, Health & Independence connecting Seniors, Caregivers, and Doctors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
